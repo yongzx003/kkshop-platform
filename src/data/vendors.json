@@ -1,0 +1,61 @@
+[
+  {
+    "id": "avocado-pondok",
+    "name": "Avocado Pondok",
+    "tagline": "Fresh avocados straight from the farm",
+    "description": "We provide premium quality avocados, freshly picked every day from our farm in Keningau.",
+    "phone": "601110900962",
+    "whatsapp": "601110900962",
+    "categories": ["Fruits"],
+    "products": [
+      {
+        "id": "avo-hass",
+        "name": "Hass Avocado",
+        "price": 8.00,
+        "unit": "per kg",
+        "type": "kg",
+        "description": "Creamy & rich Hass avocado. Great for salads and smoothies.",
+        "inStock": true
+      },
+      {
+        "id": "avo-local",
+        "name": "Local Avocado",
+        "price": 5.00,
+        "unit": "per kg",
+        "type": "kg",
+        "description": "Fresh local avocado, naturally sweet. Medium size.",
+        "inStock": true
+      }
+    ]
+  },
+  {
+    "id": "puffersKK",
+    "name": "Puffers KK",
+    "tagline": "Fresh home-made puffers with a satisfactory bite",
+    "description": "We provide premium quality puffs.",
+    "phone": "601110900962",
+    "whatsapp": "601110900962",
+    "categories": ["Puffs"],
+    "products": [
+      {
+        "id": "durian-puff",
+        "name": "Durian Puff",
+        "price": 10.00,
+        "unit": "per piece",
+        "type": "unit",
+        "description": "Creamy durian puff. Great for durian lovers.",
+        "inStock": true
+      },
+      {
+        "id": "matcha-puff",
+        "name": "Matcha Puff",
+        "price": 8.00,
+        "unit": "per piece",
+        "type": "unit",
+        "description": "Delicious matcha puff with a hint of green tea.",
+        "inStock": true
+      }
+    ]
+  }
+
+]

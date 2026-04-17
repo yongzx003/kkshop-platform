@@ -1,0 +1,279 @@
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 100;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  animation: backdrop-in 0.2s ease;
+}
+
+@keyframes backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal {
+  background: white;
+  border-radius: 24px 24px 0 0;
+  width: 100%;
+  max-width: 560px;
+  max-height: 90dvh;
+  overflow-y: auto;
+  animation: slide-up 0.25s ease;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@keyframes slide-up {
+  from { transform: translateY(60px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* ── Modal Header ── */
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 20px 0;
+}
+
+.modal-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.modal-close {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--sand);
+  color: var(--text-mid);
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-close:active { opacity: 0.7; }
+
+/* ── Product Summary ── */
+.modal-product-summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 20px;
+  padding: 14px;
+  background: var(--green-pale);
+  border-radius: var(--radius-sm);
+}
+
+.modal-product-icon {
+  font-size: 32px;
+}
+
+.modal-product-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+.modal-product-price {
+  font-size: 14px;
+  color: var(--green-mid);
+  margin-top: 2px;
+}
+
+/* ── Form Fields ── */
+.modal-body {
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-dark);
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.req {
+  color: var(--red);
+}
+
+.field-label-en {
+  font-size: 12px;
+  color: var(--text-light);
+  font-weight: 400;
+  margin-left: 4px;
+}
+
+.field-label-optional {
+  font-size: 12px;
+  color: var(--text-light);
+  font-weight: 400;
+  margin-left: 4px;
+}
+
+.field-textarea {
+  resize: vertical;
+  min-height: 80px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.field-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid var(--brown-light);
+  border-radius: var(--radius-sm);
+  font-size: 17px;
+  font-family: inherit;
+  color: var(--text-dark);
+  background: white;
+  transition: border-color 0.15s;
+  min-height: 52px;
+}
+
+.field-input:focus {
+  outline: none;
+  border-color: var(--green-mid);
+}
+
+.field-input.field-error {
+  border-color: var(--red);
+}
+
+.error-msg {
+  font-size: 13px;
+  color: var(--red);
+}
+
+/* ── Quantity Control ── */
+.qty-control {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  border: 2px solid var(--brown-light);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.qty-btn {
+  width: 56px;
+  height: 52px;
+  font-size: 24px;
+  color: var(--green-dark);
+  background: var(--sand);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 300;
+}
+
+.qty-btn:active { background: var(--brown-light); }
+
+.qty-input {
+  flex: 1;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: inherit;
+  border: none;
+  outline: none;
+  padding: 12px 4px;
+  color: var(--text-dark);
+  min-width: 0;
+  -moz-appearance: textfield;
+}
+
+.qty-input::-webkit-inner-spin-button,
+.qty-input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+/* ── Order Total ── */
+.order-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: var(--sand);
+  border-radius: var(--radius-sm);
+  font-size: 16px;
+  color: var(--text-mid);
+  font-weight: 600;
+}
+
+.order-total-amount {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+/* ── Footer Buttons ── */
+.modal-footer {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.whatsapp-btn {
+  background: #25D366;
+  color: white;
+  font-size: 17px;
+  font-weight: 700;
+  padding: 16px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 56px;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+@media (hover: hover) {
+  .whatsapp-btn:hover {
+    background: #1ebe5a;
+    transform: scale(1.02);
+  }
+}
+
+.whatsapp-btn:active {
+  background: #1aab50;
+  transform: scale(0.98);
+}
+
+.wa-icon {
+  display: flex;
+  align-items: center;
+}
+
+.cancel-btn {
+  background: var(--sand);
+  color: var(--text-mid);
+  font-size: 16px;
+  font-weight: 600;
+  padding: 14px;
+  border-radius: var(--radius-sm);
+  min-height: 52px;
+  transition: background 0.15s;
+}
+
+.cancel-btn:active { background: var(--brown-light); }
